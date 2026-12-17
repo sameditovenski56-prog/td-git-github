@@ -1,6 +1,8 @@
 \# evenements
 
-.Atelier git: a definir
+.Atelier git: 21 novembre 2026
 
-.Atelier GitHub: date a definir
+.Atelier GitHub: 14 Decembre 2026
+
+
 
